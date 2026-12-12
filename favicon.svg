@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Find Your King">
+  <rect width="32" height="32" rx="8" fill="#08080a"/>
+  <path d="M11 8h11v3.2h-7.6v4.1h6.3v3.2h-6.3V24H11z" fill="#ec1f4f"/>
+</svg>
