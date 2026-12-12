@@ -1,176 +1,165 @@
 <!doctype html>
-<html lang="en">
+<html lang="es">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Find Your King — Find Your Kind. Find Your Kingdom.</title>
-<meta name="description" content="A dating app for gay men built around what you are actually up for: coffee, the gym, a date, a night out, or a hookup. Pre-launch. Built by Cerison Brown.">
+<title>Find Your King</title>
+<meta name="description" id="meta-description" content="">
 <meta property="og:title" content="Find Your King">
-<meta property="og:description" content="Find Your Kind. Find Your Kingdom. A dating app built around what you are actually up for.">
+<meta property="og:description" id="og-description" content="">
 <meta property="og:type" content="website">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b0b0f'/%3E%3Cpath d='M8 21h16l-2-9-4 3-2-5-2 5-4-3z' fill='%23e8b04b'/%3E%3C/svg%3E">
-<style>
-  :root{
-    --ink:#f4f1ea; --dim:#a9a49a; --bg:#0b0b0f; --panel:#14141a;
-    --gold:#e8b04b; --line:#26262e;
-  }
-  *{box-sizing:border-box}
-  html{-webkit-text-size-adjust:100%}
-  body{
-    margin:0; background:var(--bg); color:var(--ink);
-    font:16px/1.65 ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;
-    -webkit-font-smoothing:antialiased;
-  }
-  h1,h2,h3{font-family:ui-serif,Georgia,"Times New Roman",serif; font-weight:600; letter-spacing:-.01em; margin:0}
-  a{color:inherit}
-  .wrap{max-width:760px; margin:0 auto; padding:0 24px}
-  .eyebrow{
-    font-size:11px; letter-spacing:.18em; text-transform:uppercase;
-    color:var(--gold); font-weight:600;
-  }
-  /* hero */
-  header{padding:72px 0 40px; border-bottom:1px solid var(--line)}
-  .crown{width:30px;height:30px;display:block;margin-bottom:26px}
-  h1{font-size:clamp(40px,9vw,66px); line-height:1.02; letter-spacing:-.02em}
-  .tag{margin-top:14px; font-family:ui-serif,Georgia,serif; font-size:clamp(17px,3.4vw,21px); color:var(--gold)}
-  .lede{margin-top:26px; font-size:clamp(17px,3vw,20px); color:var(--ink); max-width:52ch}
-  .sub{margin-top:14px; color:var(--dim); max-width:52ch}
-  .cta{margin-top:34px; display:flex; flex-wrap:wrap; gap:12px; align-items:center}
-  .btn{
-    display:inline-block; padding:13px 22px; border-radius:999px; text-decoration:none;
-    background:var(--gold); color:#151006; font-weight:650; font-size:15px;
-    border:1px solid var(--gold); transition:transform .15s ease, opacity .15s ease;
-  }
-  .btn:hover{transform:translateY(-1px); opacity:.92}
-  .btn.ghost{background:transparent; color:var(--ink); border-color:var(--line)}
-  .note{margin-top:16px; font-size:13px; color:var(--dim)}
-  /* sections */
-  section{padding:56px 0; border-bottom:1px solid var(--line)}
-  h2{font-size:clamp(24px,4.4vw,31px); margin-bottom:18px}
-  p{max-width:58ch}
-  p+p{margin-top:14px}
-  .muted{color:var(--dim)}
-  .cards{display:grid; gap:14px; margin-top:28px}
-  @media(min-width:680px){ .cards{grid-template-columns:1fr 1fr} }
-  .card{background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:22px}
-  .card h3{font-size:19px; margin-bottom:8px}
-  .card p{font-size:15px; color:var(--dim); margin:0}
-  ul.plain{list-style:none; padding:0; margin:24px 0 0}
-  ul.plain li{
-    padding:14px 0; border-top:1px solid var(--line); display:flex; gap:14px;
-    font-size:15px;
-  }
-  ul.plain li span:first-child{color:var(--gold); font-weight:600; min-width:22px}
-  ul.plain li:last-child{border-bottom:1px solid var(--line)}
-  blockquote{
-    margin:26px 0 0; padding-left:20px; border-left:2px solid var(--gold);
-    font-family:ui-serif,Georgia,serif; font-size:19px; line-height:1.5; color:var(--ink);
-  }
-  .status{display:flex; flex-wrap:wrap; gap:10px; margin-top:24px}
-  .pill{
-    font-size:12.5px; padding:6px 12px; border-radius:999px;
-    border:1px solid var(--line); color:var(--dim);
-  }
-  .pill.now{color:var(--gold); border-color:#4a3a17; background:#1a1508}
-  footer{padding:48px 0 72px}
-  footer p{font-size:14px; color:var(--dim)}
-  .sig{margin-top:8px; font-size:14px}
-  .sig a{color:var(--gold); text-decoration:none; border-bottom:1px solid #4a3a17}
-</style>
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="booting" data-page="home">
 
-<header>
-  <div class="wrap">
-    <svg class="crown" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 24h24l-3-14-6 4.5L16 6l-3 8.5L7 10z" fill="#e8b04b"/><rect x="4" y="25.5" width="24" height="2.5" fill="#e8b04b"/></svg>
-    <div class="eyebrow">Pre-launch &middot; Malta &amp; Spain</div>
-    <h1>Find Your King</h1>
-    <div class="tag">Find Your Kind. Find Your Kingdom.</div>
-    <p class="lede">A dating app for gay men where you can say what you are actually up for &mdash; coffee, the gym, a date, a night out, or a hookup &mdash; without pretending it is something else.</p>
-    <p class="sub">Built because attention and interest are not the same thing, and because nobody should have to perform a version of themselves just to be included.</p>
-    <div class="cta">
-      <a class="btn" href="mailto:cerisonbrown@gmail.com?subject=Find%20Your%20King%20%E2%80%94%20keep%20me%20posted">Register interest</a>
-      <a class="btn ghost" href="#built">What is built so far</a>
+<a class="skip-link" href="#main" data-t="nav.skip"></a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="./" aria-label="Find Your King">FYK<span class="brand-dot" aria-hidden="true">.</span></a>
+    <div class="header-right">
+      <nav class="header-nav">
+        <a href="#how" data-t="nav.how"></a>
+      </nav>
+      <div class="lang-switch" role="group" data-aria="lang.label">
+        <button type="button" class="lang-btn" data-lang="es" data-t="lang.es" data-aria="lang.toEs" aria-pressed="true"></button>
+        <button type="button" class="lang-btn" data-lang="en" data-t="lang.en" data-aria="lang.toEn" aria-pressed="false"></button>
+      </div>
+      <a class="header-join" href="#join" data-t="nav.join"></a>
     </div>
-    <p class="note">No waitlist database yet. Email opens a message to the founder, and that message is the waitlist.</p>
   </div>
 </header>
 
-<section id="problem">
-  <div class="wrap">
-    <div class="eyebrow">The problem</div>
-    <h2>You can get attention from hundreds of people and still feel alone.</h2>
-    <p>On the apps that exist, a conversation often turns sexual in the first three messages, or it turns into an invitation you did not ask for. You say yes to something you are not comfortable with because the alternative is another night on your own. Somebody talks to you for hours, suggests meeting, then disappears without a word.</p>
-    <p>None of that is a character flaw in the people using those apps. It is a design problem. The app only gives you one way to signal what you want, so everybody has to guess, and the guess defaults to the loudest thing on the screen: a photograph.</p>
-    <p class="muted">Hookups are not the problem. Pressure is.</p>
-  </div>
-</section>
+<main id="main">
 
-<section id="product">
-  <div class="wrap">
-    <div class="eyebrow">What it does</div>
-    <h2>Three things, done properly.</h2>
-    <div class="cards">
-      <div class="card">
-        <h3>Up For</h3>
-        <p>Declare what you are up for right now: coffee, dinner, a date, a gym partner, a night out, someone to show you around a new city, console games, a film, or a hookup. Everyone can change their mind, always. The point is that nobody has to decode you.</p>
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <p class="eyebrow" data-t="hero.eyebrow"></p>
+      <h1 class="hero-title">
+        <span class="hero-line" data-t="hero.titleLead"></span>
+        <span class="hero-line accent" data-t="hero.titleAccent"></span>
+      </h1>
+      <p class="hero-lede" data-t="hero.lede"></p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#join" data-t="hero.primary"></a>
+        <a class="btn btn-ghost" href="#how" data-t="hero.secondary"></a>
       </div>
-      <div class="card">
-        <h3>The Feed</h3>
-        <p>More than a profile picture. A place to express something and to find people through it. Attraction still matters. It just does not get to be the only thing that matters.</p>
-      </div>
-      <div class="card">
-        <h3>Safety you can read</h3>
-        <p>A verification badge that states exactly what was checked. Reports and blocks that are free. A safety centre that shows the reason for an action, the evidence window, and a real appeal path &mdash; not a template reply.</p>
-      </div>
-      <div class="card">
-        <h3>Nothing gated</h3>
-        <p>No ads, no boost, no &ldquo;see who liked you&rdquo; paywall. If a supporter tier ever ships it buys cosmetics, never reach, safety, or visibility.</p>
+      <div class="launch-block">
+        <p class="launch-label" data-t="launch.label"></p>
+        <dl class="launch-facts">
+          <div>
+            <dt data-t="launch.cityLabel"></dt>
+            <dd id="launch-city" data-t="launch.city"></dd>
+          </div>
+          <div>
+            <dt data-t="launch.dateLabel"></dt>
+            <dd id="launch-when"></dd>
+          </div>
+        </dl>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<section id="built">
-  <div class="wrap">
-    <div class="eyebrow">Where it actually is</div>
-    <h2>Built, tested, and not launched.</h2>
-    <p>This is not a mockup and it is not a launch. The app exists as a Flutter client with a Supabase backend: profiles, the Up For system, the Feed, chat with thread-grounded quick replies, plans, albums, two-factor authentication enforced at the database level, and a call UI.</p>
-    <p>What that means in numbers, measured rather than claimed: 346 automated tests passing, a clean static analysis run, an iOS release build and a web build, and a database with 98 tables and views and 76 server-side functions.</p>
-    <div class="status">
-      <span class="pill now">App built</span>
-      <span class="pill now">346 tests passing</span>
-      <span class="pill">0 users</span>
-      <span class="pill">No public build yet</span>
-      <span class="pill">Moderation not staffed</span>
+  <section id="how" class="section">
+    <div class="wrap">
+      <p class="kicker" data-t="how.kicker"></p>
+      <h2 class="section-title" data-t="how.title"></h2>
+      <p class="section-lede" data-t="how.lede"></p>
+      <ol class="steps" id="steps"></ol>
     </div>
-    <p class="muted" style="margin-top:22px; font-size:14.5px">The two honest gaps before a public launch are moderation staffing and a public build. A dating product without a human response path is not shippable, so that comes first.</p>
-  </div>
-</section>
+  </section>
 
-<section id="who">
-  <div class="wrap">
-    <div class="eyebrow">Who is building it</div>
-    <h2>Cerison Brown, founder.</h2>
-    <p>Solo founder, based between Malta and Spain. Eleven years as a QA automation engineer in regulated software &mdash; Play'n GO, the Malta-licensed iGaming supplier, ERS Insurance, and Virgin Media &mdash; building test functions from nothing and shipping the release gates that keep them honest.</p>
-    <p>Before this, five years in Malta and a year in Madrid. Find Your King came out of that year, and out of what the apps did to somebody who was already struggling.</p>
-    <blockquote>&ldquo;I cannot change how people behave. I can try to change the platform they behave on.&rdquo;</blockquote>
-    <p class="sig" style="margin-top:26px">
-      <a href="https://linkedin.com/in/cerison" rel="me">LinkedIn</a> &nbsp;&middot;&nbsp;
-      <a href="https://github.com/CerisonAutomation" rel="me">GitHub</a> &nbsp;&middot;&nbsp;
-      <a href="mailto:cerisonbrown@gmail.com">cerisonbrown@gmail.com</a>
+  <section id="different" class="section">
+    <div class="wrap">
+      <p class="kicker" data-t="why.kicker"></p>
+      <h2 class="section-title" data-t="why.title"></h2>
+      <p class="section-lede" data-t="why.lede"></p>
+      <ul class="cards" id="cards"></ul>
+    </div>
+  </section>
+
+  <section id="price" class="section">
+    <div class="wrap">
+      <p class="kicker" data-t="price.kicker"></p>
+      <h2 class="section-title" data-t="price.title"></h2>
+      <p class="free-line" data-t="price.free"></p>
+      <p class="section-lede" data-t="price.lede"></p>
+      <div class="plans" id="plans"></div>
+      <p class="fine" data-t="price.fine"></p>
+    </div>
+  </section>
+
+  <section id="screens" class="section" hidden>
+    <div class="wrap">
+      <p class="kicker" data-t="screens.kicker"></p>
+      <h2 class="section-title" data-t="screens.title"></h2>
+      <p class="section-lede" data-t="screens.lede"></p>
+      <ul class="shots" id="shots"></ul>
+    </div>
+  </section>
+
+  <section id="join" class="section">
+    <div class="wrap">
+      <div class="join-panel">
+        <p class="kicker" data-t="signup.kicker"></p>
+        <h2 class="section-title" data-t="signup.title"></h2>
+        <p class="section-lede" data-t="signup.lede"></p>
+        <form id="join-form" class="join-form" novalidate>
+          <label class="sr-only" for="email" data-t="signup.label"></label>
+          <input id="email" name="email" type="email" inputmode="email" autocomplete="email" spellcheck="false" required data-placeholder="signup.placeholder">
+          <button class="btn btn-primary" type="submit" id="join-btn" data-t="signup.ctaEmpty"></button>
+        </form>
+        <p class="form-error" id="join-error" role="alert" hidden data-t="signup.error"></p>
+        <p class="join-note" id="join-note" hidden data-t="signup.mailNote"></p>
+        <p class="fine"><span data-t="signup.hint"></span> <a class="fine-link" href="legal.html#privacy" data-t="signup.hintLink"></a></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <a class="brand" href="./" aria-label="Find Your King">FYK<span class="brand-dot" aria-hidden="true">.</span></a>
+    <nav class="footer-links">
+      <a href="legal.html#privacy" data-t="footer.privacy"></a>
+      <a href="legal.html#terms" data-t="footer.terms"></a>
+      <a href="legal.html#safety" data-t="footer.safety"></a>
+    </nav>
+    <p class="footer-contact">
+      <span data-t="footer.contactLabel"></span>
+      <a id="contact-link" href="mailto:cerisonbrown@gmail.com">cerisonbrown@gmail.com</a>
     </p>
-  </div>
-</section>
-
-<footer>
-  <div class="wrap">
-    <p><strong>Find Your King. Find Your Kind. Find Your Kingdom.</strong></p>
-    <p>Sometimes what somebody needs is not another compliment about how they look. Sometimes they just need somebody to say: do you fancy grabbing a coffee? And actually mean it.</p>
-    <p style="margin-top:24px">&copy; 2026 Cerison Brown. No trackers, no cookies, no analytics on this page.</p>
+    <p class="footer-fine"><span data-t="footer.copyright"></span> · <span data-t="footer.fine"></span></p>
   </div>
 </footer>
 
+<template id="tpl-step">
+  <li class="step">
+    <span class="step-n"></span>
+    <h3 class="step-title"></h3>
+    <p class="step-body"></p>
+  </li>
+</template>
+
+<template id="tpl-card">
+  <li class="card">
+    <h3 class="card-title"></h3>
+    <p class="card-body"></p>
+  </li>
+</template>
+
+<template id="tpl-plan">
+  <article class="plan">
+    <h3 class="plan-name"></h3>
+    <p class="plan-price"><span class="plan-amount"></span><span class="plan-per"></span></p>
+    <p class="plan-note"></p>
+  </article>
+</template>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
 </body>
 </html>
