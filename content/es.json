@@ -1,0 +1,152 @@
+{
+  "meta": {
+    "title": "Find Your King — citas para hombres gay en Madrid",
+    "description": "Una app de citas para hombres gay en la que cada perfil dice lo que busca: un café, un plan, una noche o algo serio. Abrimos en Madrid."
+  },
+  "nav": {
+    "skip": "Saltar al contenido",
+    "how": "Cómo funciona",
+    "join": "Únete"
+  },
+  "lang": {
+    "label": "Idioma",
+    "es": "ES",
+    "en": "EN",
+    "toEs": "Ver esta página en español",
+    "toEn": "Ver esta página en inglés"
+  },
+  "hero": {
+    "eyebrow": "Pre-lanzamiento · Madrid",
+    "titleLead": "Di lo que buscas.",
+    "titleAccent": "Encuentra a tu rey.",
+    "lede": "Una app de citas para hombres gay en la que cada perfil dice lo que busca: un café, un plan, una noche o algo serio.",
+    "primary": "Únete",
+    "secondary": "Cómo funciona"
+  },
+  "launch": {
+    "label": "Lanzamiento",
+    "cityLabel": "Ciudad",
+    "city": "Madrid",
+    "dateLabel": "Fecha",
+    "noDate": "Otoño 2026 — Madrid primero"
+  },
+  "how": {
+    "kicker": "Cómo funciona",
+    "title": "Tres pasos. Nada más.",
+    "lede": "Sin tutoriales, sin monedas y sin trucos.",
+    "steps": [
+      {
+        "n": "01",
+        "title": "Di qué buscas",
+        "body": "Elige tu Up For: café, gimnasio, una cita, una noche o algo serio. Puedes cambiarlo cuando quieras."
+      },
+      {
+        "n": "02",
+        "title": "Mira el Feed",
+        "body": "Más que fotos. Mira qué escribe y qué busca cada hombre. Habla con quien te encaja."
+      },
+      {
+        "n": "03",
+        "title": "Habla y queda",
+        "body": "Si hay match, escribes. Si no, no pasa nada. La app no te vende atención."
+      }
+    ]
+  },
+  "why": {
+    "kicker": "Qué cambia",
+    "title": "Cuatro cosas que otras apps no hacen.",
+    "lede": "Cada una se puede comprobar en la app.",
+    "cards": [
+      {
+        "title": "Up For",
+        "body": "Cada hombre dice lo que busca antes de hablar. Nada de adivinar por una foto."
+      },
+      {
+        "title": "El Feed",
+        "body": "Más que una foto de perfil. Un sitio para decir algo y encontrar gente por eso."
+      },
+      {
+        "title": "Seguridad que se lee",
+        "body": "La verificación dice qué se comprobó y qué no. Bloquear y reportar son gratis. La seguridad no se paga."
+      },
+      {
+        "title": "Nada bloqueado",
+        "body": "Sin anuncios, sin boost, sin «mira quién te ha dado like» de pago. Si algún día hay un nivel de apoyo, solo compra cosmética: nunca alcance, seguridad ni visibilidad."
+      }
+    ]
+  },
+  "price": {
+    "kicker": "Precios",
+    "title": "Madrid primero.",
+    "free": "La app base es gratis. Sin anuncios.",
+    "lede": "Dos niveles de pago, cuando quieras. El uso normal no depende de pagar.",
+    "plans": [
+      {
+        "name": "Plus",
+        "amount": "7,99 €",
+        "per": "al mes",
+        "note": "Cancela cuando quieras."
+      },
+      {
+        "name": "Crown",
+        "amount": "14,99 €",
+        "per": "al mes",
+        "note": "Cancela cuando quieras."
+      }
+    ],
+    "fine": "Precios en euros."
+  },
+  "signup": {
+    "kicker": "Lista de lanzamiento",
+    "title": "Sé de los primeros en Madrid.",
+    "lede": "Deja tu correo. Te escribimos cuando la app abra en Madrid.",
+    "label": "Correo electrónico",
+    "placeholder": "tu@correo.es",
+    "cta": "Únete",
+    "ctaEmpty": "Únete a la lista",
+    "mailNote": "Todavía no hay base de datos para la lista: el botón abre un correo al fundador con tu dirección.",
+    "hint": "Usamos tu correo solo para avisarte del lanzamiento.",
+    "hintLink": "Más en Privacidad.",
+    "error": "Escribe un correo válido.",
+    "mailSubject": "Find Your King — quiero entrar en la lista",
+    "mailBody": "Mi correo"
+  },
+  "screens": {
+    "kicker": "La app",
+    "title": "Así se ve.",
+    "lede": "Capturas reales de la app."
+  },
+  "footer": {
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "safety": "Seguridad",
+    "contactLabel": "Escríbenos",
+    "email": "cerisonbrown@gmail.com",
+    "copyright": "© 2026 Cerison Brown",
+    "fine": "Sin cookies, sin rastreadores, sin anuncios."
+  },
+  "legal": {
+    "title": "Legal y seguridad",
+    "lede": "Lo que hacemos con tus datos, las reglas de uso y lo que hace la app para protegerte.",
+    "back": "Volver al inicio",
+    "draft": "Borrador. Pendiente de revisión legal antes del lanzamiento.",
+    "privacy": {
+      "title": "Privacidad",
+      "p1": "Esta página no usa cookies, ni rastreadores, ni analítica.",
+      "p2": "Si dejas tu correo en la lista de lanzamiento, lo usamos solo para avisarte de la apertura en Madrid.",
+      "p3": "Puedes pedir que borremos tu correo cuando quieras: escribe al correo de contacto de abajo."
+    },
+    "terms": {
+      "title": "Términos",
+      "p1": "La app es para hombres gay mayores de 18 años.",
+      "p2": "Las fechas de lanzamiento y los precios pueden cambiar antes de la apertura.",
+      "p3": "El trato es simple: nada de acoso, nada de suplantar a otra persona, nada de contenido ilegal."
+    },
+    "safety": {
+      "title": "Seguridad",
+      "p1": "Bloquear y reportar son gratis, siempre, y no piden ninguna suscripción.",
+      "p2": "La insignia de verificación dice qué se comprobó y qué no. No es una promesa de conducta.",
+      "p3": "En una emergencia, llama al 112. La app no sustituye a los servicios de emergencia."
+    }
+  }
+}
